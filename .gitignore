@@ -1,0 +1,25 @@
+# OS
+Thumbs.db
+desktop.ini
+
+# Logs and databases
+*.log
+*.sql
+
+# PHP / vendor
+/vendor/
+/node_modules/
+.env
+
+# Project-specific
+config.ini
+*/config.ini
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Composer
+/composer.lock
