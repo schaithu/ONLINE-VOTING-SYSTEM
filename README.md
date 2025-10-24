@@ -1,3 +1,15 @@
+# Online Voting System
+
+This is a PHP-based online voting system. It requires a PHP-capable web server and a MySQL database.
+
+Quick start (development):
+
+1. Install PHP or XAMPP/WAMP (for Apache + MySQL).
+2. Copy `conn.php.example` to `conn.php` and update DB credentials.
+3. Import the SQL schema: `db/votesystem.sql` into your MySQL server.
+4. Serve the project (PHP built-in server or Apache) and open the site in your browser.
+
+See `db/` for the database schema and `votesystem/` for the application files.
 # ONLINE VOTING SYSTEM
 
 <br>
